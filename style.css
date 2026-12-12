@@ -140,6 +140,12 @@ footer p {
     }
 }
 
+@media (min-width: 768px) {
+    .project-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 img {
     max-width: 100%;
     height: auto;
